@@ -1,0 +1,712 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Road Safety Awareness Project</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e3a8a,#065f46);
+color:white;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.5);
+}
+
+header h1{
+font-size:75px;
+text-shadow:5px 5px 10px black;
+animation:zoom 2s infinite alternate;
+}
+
+@keyframes zoom{
+from{transform:scale(1);}
+to{transform:scale(1.05);}
+}
+
+header p{
+font-size:24px;
+margin-top:20px;
+max-width:900px;
+line-height:1.8;
+}
+
+.btn{
+margin-top:35px;
+padding:15px 35px;
+background:#facc15;
+color:black;
+font-size:20px;
+font-weight:bold;
+border-radius:40px;
+text-decoration:none;
+transition:0.4s;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.1);
+}
+
+/* NAVIGATION */
+
+nav{
+position:sticky;
+top:0;
+background:#020617;
+padding:18px;
+text-align:center;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#facc15;
+}
+
+/* SECTION */
+
+section{
+width:92%;
+margin:50px auto;
+padding:35px;
+background:rgba(255,255,255,0.1);
+border-radius:25px;
+backdrop-filter:blur(8px);
+box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+h2{
+font-size:42px;
+margin-bottom:25px;
+color:#facc15;
+border-left:8px solid white;
+padding-left:15px;
+}
+
+h3{
+font-size:28px;
+margin-top:20px;
+margin-bottom:15px;
+color:#fde68a;
+}
+
+p,li{
+font-size:18px;
+line-height:1.9;
+}
+
+/* IMAGES */
+
+.main-img{
+width:100%;
+max-height:300px;
+object-fit:cover;
+border-radius:20px;
+margin-top:20px;
+}
+
+.road-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.safe-road{
+background:#166534;
+padding:25px;
+border-radius:20px;
+}
+
+.unsafe-road{
+background:#991b1b;
+padding:25px;
+border-radius:20px;
+}
+
+.safe-road img,
+.unsafe-road img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+margin-top:15px;
+}
+
+/* CARDS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:rgba(255,255,255,0.25);
+}
+
+.emoji{
+font-size:70px;
+margin-bottom:15px;
+}
+
+/* TABLE */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:25px;
+}
+
+th{
+background:#facc15;
+color:black;
+padding:15px;
+font-size:20px;
+}
+
+td{
+padding:15px;
+background:rgba(255,255,255,0.12);
+text-align:center;
+}
+
+/* WARNING */
+
+.warning{
+margin-top:25px;
+padding:20px;
+background:#dc2626;
+border-radius:15px;
+font-size:22px;
+font-weight:bold;
+}
+
+/* QUOTE */
+
+.quote{
+margin-top:30px;
+padding:25px;
+background:#0f766e;
+border-left:8px solid yellow;
+border-radius:15px;
+font-size:24px;
+font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+background:#020617;
+padding:35px;
+text-align:center;
+margin-top:50px;
+font-size:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header h1{
+font-size:45px;
+}
+
+h2{
+font-size:32px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<h1>🚦 ROAD SAFETY AWARENESS 🚦</h1>
+
+<p>
+Road safety awareness is one of the most important responsibilities of every citizen. 
+Following traffic rules and regulations helps to reduce accidents, protect human lives, and create disciplined society. 
+Every year thousands of accidents occur due to careless driving, over speeding, drunk driving, and lack of awareness about traffic rules.
+</p>
+
+<a href="#intro" class="btn">Explore Project</a>
+
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<a href="#intro">Introduction</a>
+<a href="#importance">Importance</a>
+<a href="#roads">Road Types</a>
+<a href="#rules">Rules</a>
+<a href="#license">License</a>
+<a href="#fines">Fines</a>
+<a href="#tips">Tips</a>
+<a href="#emergency">Emergency</a>
+
+</nav>
+
+<!-- INTRODUCTION -->
+
+<section id="intro">
+
+<h2>📘 Introduction</h2>
+
+<p>
+Road safety awareness means understanding traffic rules, road signs, and safe driving practices. 
+Road safety is necessary for drivers, passengers, cyclists, and pedestrians. 
+Every citizen should know the importance of traffic discipline and follow safety rules properly.
+</p>
+
+<p>
+Many accidents happen because of careless behavior such as over speeding, signal jumping, drunk driving, and using mobile phones while driving. 
+Road safety education helps people become responsible citizens and reduces the number of accidents.
+</p>
+
+<img class="main-img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop">
+
+<div class="warning">
+⚠️ Warning: Rash driving and over speeding can cause fatal accidents and loss of life.
+</div>
+
+</section>
+
+<!-- IMPORTANCE -->
+
+<section id="importance">
+
+<h2>🌍 Importance of Road Safety</h2>
+
+<p>
+Road safety is important because it saves lives and prevents injuries. 
+Safe roads create discipline among people and help maintain smooth traffic flow. 
+Road safety also reduces traffic congestion, vehicle damage, and financial loss caused by accidents.
+</p>
+
+<p>
+Following traffic rules helps protect not only drivers but also passengers and pedestrians. 
+Every citizen must cooperate in creating a safer environment on roads.
+</p>
+
+<div class="quote">
+🚘 “Drive Carefully — Your Family Is Waiting For You.”
+</div>
+
+</section>
+
+<!-- SAFE VS UNSAFE ROAD -->
+
+<section id="roads">
+
+<h2>🛣️ Safe Road vs Unsafe Road</h2>
+
+<p>
+Safe roads and unsafe roads show the difference between disciplined driving and careless driving behavior. 
+Road conditions and driver responsibility play an important role in reducing accidents.
+</p>
+
+<div class="road-container">
+
+<!-- SAFE ROAD -->
+
+<div class="safe-road">
+
+<h3>✅ Safe Road</h3>
+
+<p>
+Safe roads follow proper traffic management and safety measures. 
+Drivers obey traffic rules and drive responsibly. 
+Road signs, zebra crossings, street lights, and speed limits help maintain safety on roads.
+</p>
+
+<ul>
+
+<li>✔️ Drivers wear helmets and seat belts.</li>
+<li>✔️ Traffic signals are followed properly.</li>
+<li>✔️ Vehicles move within speed limits.</li>
+<li>✔️ Drivers avoid mobile phone usage.</li>
+<li>✔️ Pedestrians use zebra crossings safely.</li>
+<li>✔️ Vehicles are serviced regularly.</li>
+
+</ul>
+
+<img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+<!-- UNSAFE ROAD -->
+
+<div class="unsafe-road">
+
+<h3>❌ Unsafe Road</h3>
+
+<p>
+Unsafe roads are dangerous because drivers ignore traffic rules and drive carelessly. 
+Many accidents occur because of over speeding, drunk driving, and reckless behavior.
+</p>
+
+<p>
+Poor road conditions such as potholes, damaged roads, and lack of traffic signs increase accident risks. 
+Unsafe driving can lead to injuries, disabilities, and death.
+</p>
+
+<ul>
+
+<li>❌ Rash and careless driving.</li>
+<li>❌ Over speeding in crowded areas.</li>
+<li>❌ Drunk driving and dangerous stunts.</li>
+<li>❌ Using mobile phones while driving.</li>
+<li>❌ Ignoring traffic signals and signs.</li>
+<li>❌ Driving without helmets or seat belts.</li>
+
+</ul>
+
+<img src="https://images.unsplash.com/photo-1605152276897-4f618f831968?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</div>
+
+<div class="warning">
+⚠️ Most road accidents happen due to human negligence and careless driving.
+</div>
+
+</section>
+
+<!-- RULES -->
+
+<section id="rules">
+
+<h2>📋 Traffic Rules and Regulations</h2>
+
+<p>
+Traffic rules are designed to maintain discipline and safety on roads. 
+Every driver must follow traffic laws carefully to prevent accidents and protect lives.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<div class="emoji">🪖</div>
+<h3>Wear Helmet</h3>
+<p>Helmet protects riders from serious head injuries.</p>
+</div>
+
+<div class="card">
+<div class="emoji">💺</div>
+<h3>Seat Belt</h3>
+<p>Seat belts protect passengers during accidents.</p>
+</div>
+
+<div class="card">
+<div class="emoji">📵</div>
+<h3>No Mobile Usage</h3>
+<p>Using mobile phones while driving causes distractions.</p>
+</div>
+
+<div class="card">
+<div class="emoji">🚦</div>
+<h3>Follow Signals</h3>
+<p>Always obey traffic lights and road signs.</p>
+</div>
+
+<div class="card">
+<div class="emoji">🏎️</div>
+<h3>Speed Limits</h3>
+<p>Drive within speed limits and avoid rash driving.</p>
+</div>
+
+<div class="card">
+<div class="emoji">🍺🚫</div>
+<h3>No Drunk Driving</h3>
+<p>Drunk driving is illegal and highly dangerous.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- LICENSE -->
+
+<section id="license">
+
+<h2>🪪 Driving License Details</h2>
+
+<p>
+A driving license is an official document issued by the government that gives permission to drive vehicles legally on roads. 
+Driving without a valid license is a punishable offense.
+</p>
+
+<h3>📌 Minimum Driving Age</h3>
+
+<table>
+
+<tr>
+<th>Vehicle Type</th>
+<th>Minimum Age</th>
+</tr>
+
+<tr>
+<td>Gearless Two Wheeler</td>
+<td>16 Years</td>
+</tr>
+
+<tr>
+<td>Motorcycle</td>
+<td>18 Years</td>
+</tr>
+
+<tr>
+<td>Car</td>
+<td>18 Years</td>
+</tr>
+
+<tr>
+<td>Commercial Vehicle</td>
+<td>20 Years</td>
+</tr>
+
+</table>
+
+<h3>📄 Required Documents</h3>
+
+<ul>
+
+<li>Driving License</li>
+<li>Registration Certificate (RC)</li>
+<li>Insurance Certificate</li>
+<li>Pollution Certificate (PUC)</li>
+<li>Identity Proof</li>
+
+</ul>
+
+</section>
+
+<!-- FINES -->
+
+<section id="fines">
+
+<h2>💰 Traffic Violations and Fines</h2>
+
+<p>
+Traffic fines are imposed to maintain road discipline and reduce accidents. 
+Citizens who violate traffic rules must pay penalties according to law.
+</p>
+
+<table>
+
+<tr>
+<th>Violation</th>
+<th>Fine Amount</th>
+</tr>
+
+<tr>
+<td>No Helmet</td>
+<td>₹1000</td>
+</tr>
+
+<tr>
+<td>No Seat Belt</td>
+<td>₹1000</td>
+</tr>
+
+<tr>
+<td>Using Mobile While Driving</td>
+<td>₹5000</td>
+</tr>
+
+<tr>
+<td>Over Speeding</td>
+<td>₹4000</td>
+</tr>
+
+<tr>
+<td>Drunk Driving</td>
+<td>₹10000</td>
+</tr>
+
+<tr>
+<td>Driving Without License</td>
+<td>₹5000</td>
+</tr>
+
+<tr>
+<td>Signal Jumping</td>
+<td>₹2000</td>
+</tr>
+
+</table>
+
+</section>
+
+<!-- TIPS -->
+
+<section id="tips">
+
+<h2>✅ Road Safety Tips</h2>
+
+<ul>
+
+<li>✔️ Always wear helmet and seat belt.</li>
+<li>✔️ Maintain safe distance between vehicles.</li>
+<li>✔️ Avoid over speeding.</li>
+<li>✔️ Follow traffic signs carefully.</li>
+<li>✔️ Drive slowly during rain and fog.</li>
+<li>✔️ Service vehicles regularly.</li>
+<li>✔️ Avoid mobile phone usage while driving.</li>
+
+</ul>
+
+<div class="quote">
+🚦 “Obey Traffic Rules — Save Human Lives.”
+</div>
+
+</section>
+
+<!-- EMERGENCY -->
+
+<section id="emergency">
+
+<h2>🚑 Emergency Measures During Accidents</h2>
+
+<p>
+During road accidents people should remain calm and provide immediate help to injured victims. 
+Quick emergency response can save lives and reduce serious injuries.
+</p>
+
+<h3>📌 What To Do During Accidents?</h3>
+
+<ul>
+
+<li>Stay calm and avoid panic.</li>
+<li>Call ambulance immediately.</li>
+<li>Provide first aid if possible.</li>
+<li>Inform nearby police station.</li>
+<li>Help injured people safely.</li>
+
+</ul>
+
+<h3>📞 Emergency Numbers</h3>
+
+<table>
+
+<tr>
+<th>Service</th>
+<th>Number</th>
+</tr>
+
+<tr>
+<td>Police</td>
+<td>100</td>
+</tr>
+
+<tr>
+<td>Ambulance</td>
+<td>108</td>
+</tr>
+
+<tr>
+<td>Fire Service</td>
+<td>101</td>
+</tr>
+
+</table>
+
+<div class="warning">
+🚨 Emergency response and quick medical help can save lives during accidents.
+</div>
+
+</section>
+
+<!-- CONCLUSION -->
+
+<section>
+
+<h2>🏁 Conclusion</h2>
+
+<p>
+Road safety is not only a rule but also a responsibility of every citizen. 
+Following traffic regulations and safe driving practices can reduce accidents and save many lives.
+</p>
+
+<p>
+Every person should spread awareness about road safety and encourage others to obey traffic rules. 
+Safe roads create a better future and protect human life.
+</p>
+
+<div class="quote">
+🚘 “Safety First Today for a Better Tomorrow.”
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+Designed for Road Safety Awareness Project 🚦
+<br>
+Save Lives • Follow Rules • Drive Responsibly
+</p>
+
+</footer>
+
+</body>
+
+</html>
+```
